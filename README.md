@@ -1,7 +1,5 @@
 # Hi, I'm Jorge
 
-Low-latency systems engineer. I write C++ with pride and Java when the problem calls for it.
-
 ### Systems and C++
 
 - [**order-matching-engine**](https://github.com/jtrigoura/order-matching-engine): a limit order book with price-time priority and a thread-safe event queue, in C++20
